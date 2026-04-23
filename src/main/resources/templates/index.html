@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TesT</title>
+    <link rel="stylesheet" th:href="@{css/style.css}">
+    <link rel="stylesheet" th:href="@{js/script.js}">
+</head>
+<body>
+     <div class="container">
+        <h1>Student Profile</h1>
+        <hr>
+
+        <table>
+            <tr>
+                <td>Name</td>
+                <td th:text="${student.name}">-</td>
+            </tr>
+            <tr>
+                <td>Major</td>
+                <td th:text="${student.major}">-</td>
+            </tr>
+            <tr>
+                <td>Year</td>
+                <td th:text="${student.year}">-</td>
+            </tr>
+            <tr>
+                <td>GPA</td>
+                <td th:text="${student.gpa}">-</td>
+            </tr>
+            <tr>
+                <td>Status</td>
+                <td th:text="${student.status}">-</td>
+            </tr>
+
+        </table>
+
+        <br>
+        <button onclick="showMessage()">Click Me</button>
+        <p id="msg"></p>
+    </div>
+
+    <script th:src="@{/js/script.js}"></script>
+</body>
+</html>

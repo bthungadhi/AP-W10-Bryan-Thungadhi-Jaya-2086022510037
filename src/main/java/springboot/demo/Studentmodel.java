@@ -1,0 +1,34 @@
+package springboot.demo;
+
+public class Studentmodel {
+
+    private String name;
+    private String major;
+    private int year;
+    private double gpa;
+
+    public Studentmodel(String name, String major, int year, double gpa) {
+        this.name = name;
+        this.major = major;
+        this.year = year;
+        this.gpa = gpa;
+    }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getMajor() { return major; }
+    public void setMajor(String major) { this.major = major; }
+
+    public int getYear() { return year; }
+    public void setYear(int year) { this.year = year; }
+
+    public double getGpa() { return gpa; }
+    public void setGpa(double gpa) { this.gpa = gpa; }
+
+    public String getStatus() {
+        if (gpa >= 3.5) return "Cumlaude";
+        else if (gpa >= 2.0) return "Good Standing";
+        else return "Academic Warning";
+    }
+}
